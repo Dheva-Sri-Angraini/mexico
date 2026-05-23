@@ -16,9 +16,9 @@ class SettingTableSeeder extends Seeder
     {
         DB::table('setting')->insert([
             'id_setting' => 1,
-            'nama_perusahaan' => 'Toko Ku',
-            'alamat' => 'Jl. Kibandang Samaran Ds. Slangit',
-            'telepon' => '081234779987',
+            'nama_perusahaan' => 'Mexico Store',
+            'alamat' => 'Jln. Siliwangi, Cikalongkulon, Kab. Cianjur, Jawa Barat',
+            'telepon' => '0895324804312',
             'tipe_nota' => 1, // kecil
             'diskon' => 5,
             'path_logo' => '/img/logo.png',

@@ -82,6 +82,8 @@ class PembelianController extends Controller
         $detail = PembelianDetail::where('id_pembelian', $pembelian->id_pembelian)->get();
         foreach ($detail as $item) {
             $produk = Produk::find($item->id_produk);
+            // Harga
+            $produk->$item->hargabeli;
             $produk->stok += $item->jumlah;
             $produk->update();
         }
@@ -103,7 +105,7 @@ class PembelianController extends Controller
                 return $detail->produk->nama_produk;
             })
             ->addColumn('harga_beli', function ($detail) {
-                return 'Rp. '. format_uang($detail->harga_beli);
+                return format_uang($detail->harga_beli);
             })
             ->addColumn('jumlah', function ($detail) {
                 return format_uang($detail->jumlah);

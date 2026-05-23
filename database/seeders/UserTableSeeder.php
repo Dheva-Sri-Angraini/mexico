@@ -16,14 +16,21 @@ class UserTableSeeder extends Seeder
     {
         $users = array(
             [
-                'name' => 'Administrator',
-                'email' => 'admin@gmail.com',
+                'name' => 'Dheva Sri Angraini',
+                'email' => 'dheva@gmail.com',
                 'password' => bcrypt('123'),
-                'foto' => '/img/user.jpg',
+                'foto' => '/img/logo-20250131202415.jpg',
                 'level' => 1
             ],
             [
-                'name' => 'Kasir 1',
+                'name' => 'Mardanus',
+                'email' => 'mardanus@gmail.com',
+                'password' => bcrypt('123'),
+                'foto' => '/img/logo-20250218081250.jpeg',
+                'level' => 1
+            ],
+            [
+                'name' => 'Teteh Yulia',
                 'email' => 'kasir1@gmail.com',
                 'password' => bcrypt('123'),
                 'foto' => '/img/user.jpg',
