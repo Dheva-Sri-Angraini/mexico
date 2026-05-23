@@ -8,7 +8,7 @@ Aplikasi Point of Sale (POS) dan sistem manajemen inventaris yang komprehensif, 
 
 | Halaman Login | Dashboard Admin |
 | :---: | :---: |
-| ![Halaman Login](public/img/view_login.jpg) | ![Dashboard Admin](public/img/view_dashboard.jpg) |
+| ![Halaman Login](https://drive.google.com/file/d/1aA9dPbVU3eDxFku4CPsi1QsJWYFeemKx/view?usp=sharing) | ![Dashboard Admin](https://drive.google.com/file/d/1115aroYrcFJoe2E6uChsCj5ABTvH7RRs/view?usp=sharing) |
 | *Antarmuka login aplikasi.* | *Ringkasan statistik pendapatan dan data master.* |
 
 ---
